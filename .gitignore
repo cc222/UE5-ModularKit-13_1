@@ -1,0 +1,4 @@
+# Blender backup and temporary files
+*.blend[0-9]
+*.blend@
+*.blend.lock
