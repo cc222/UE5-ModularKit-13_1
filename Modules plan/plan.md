@@ -23,14 +23,15 @@
 12. Szyld neonowy (pionowy/poziomy)    1x3 / 2x1 m  ref: cref11, m_ref4, m_ref8
 13. Klimatyzator                       ok. 1 x 0.5 x 0.5 m   ref: m_ref3, m_ref9, sref9
 14. Krata / klatka okienna             2 x 2 m      ref: m_ref3, m_ref12
-15. Rury i kable (prosty, kolano, uchwyt)  2 m      ref: m_ref11, m_ref12, sref3
 16. Dach: zbiornik wody + antena       ok. 2 x 2 m  ref: cref3, sref6
+17. Sciana z drzwiami balkonowymi     4 x 4 m      ref: m_ref9, m_ref10, m_ref12
+18. Naroznik wewnetrzny               wys. 4 m     ref: m_ref10, m_ref6
 
 **MATERIALY**
 Brudny beton/tynk, cegla, metal malowany z rdza, szklo,
 emissive (neony), plastik (obudowy klimatyzatorow).
 
 **PODZIAL PRACY**
-***cc222***       (sciany):            1, 2, 3, 4, 13
-***sk0l0pendra*** (parter i neony):    5, 6, 11, 12, 15
+***cc222***       (sciany):            1, 2, 3, 4, 13, 17, 18
+***sk0l0pendra*** (parter i neony):    5, 6, 11, 12
 ***s35705***      (pietra i dach):     7, 8, 9, 10, 14, 16
